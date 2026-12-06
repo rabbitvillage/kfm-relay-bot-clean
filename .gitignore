@@ -1,0 +1,47 @@
+# 每隻客服機器人的金鑰、綁定碼與資料庫，絕對不要提交
+bots/
+
+# 管理機器人的金鑰、認領碼與操作紀錄，絕對不要提交
+manager/
+
+# 另開的一套（例如第二套 b）的金鑰、認領碼與共用設定：instances/<名稱>/ 底下整個都不提交
+instances/
+
+# 每日打包的對話紀錄（裡面是用戶與客服說過的話），絕對不要提交
+archive/
+
+# 操作影片的製作工程（影片工具、素材與成品；和機器人程式無關，不部署）
+video/
+
+# 共用設定（歡迎詞等，各家業主不同）
+shared.env
+
+# 資料庫
+*.db
+*.db-wal
+*.db-shm
+
+# Python 執行環境與快取
+.venv/
+__pycache__/
+*.pyc
+
+# 系統檔
+.DS_Store
+
+# 環境變數檔（只提交範本）
+.env
+.env.*
+!.env.example
+
+# 其他資料庫、日誌、快取與備份
+*.sqlite
+*.sqlite3
+*.log
+logs/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+*.bak
+*.before-*
+*-backup*
